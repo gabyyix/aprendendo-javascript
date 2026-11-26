@@ -1,1 +1,1 @@
-# aprendendo-javascript
+# Praticando-javascript
